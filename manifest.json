@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ReadEase – Dyslexia Reading Assistant",
+  "version": "1.0.1",
+  "description": "Personalize webpage reading with adjustable text size, spacing, fonts, page themes, and a reading focus guide.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
